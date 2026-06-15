@@ -53,7 +53,13 @@ function compute(){
 }
 
 function updateDisplay(){
-    display.textContent = currentOperand;
+    if(currentOperand !== ''){
+        display.textContent = currentOperand;
+    }
+    else{
+        display.textContent = previousOperand;
+    }
+    
 }
 
 function clear(){
