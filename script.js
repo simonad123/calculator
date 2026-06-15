@@ -46,7 +46,7 @@ function compute(){
             return;
     }
 
-    currentOperand = result.toString();
+    currentOperand = (Math.round(result * 100) / 100).toString();
     operator = null;
     previousOperand = '';
     updateDisplay();
