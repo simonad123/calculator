@@ -1,0 +1,100 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+#calculator{
+    background-color: lightblue;
+    padding: 26px;
+    border-radius: 5px;
+    margin-top: 100px;
+    width: 500px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px 10px black;
+    border: solid 4px blue;
+}
+
+
+#input{
+    height: 70px;
+    background-color: rgb(224, 224, 224);
+    color: black;
+    margin-bottom: 20px;
+    border: 1px solid black;
+    box-shadow: inset 5px 5px 5px black;
+    border: 2px solid blue;
+}
+
+#keyboard{
+    display: flex;
+    width: 100%;
+}
+#numbers{
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: 20px;
+}
+
+#operators{
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#display{
+    font-size: 40px;
+    padding: 7px;
+    margin: 0;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.numbersKeys, #clear{
+    width: 100px;
+    height: 100px;
+    background-color:  rgb(224, 224, 224);
+    gap: 20px;
+    border: 1px solid black;
+    margin: 5px;
+    justify-items: center;
+    align-items: center;
+    font-size: 50px;
+    border: 2px solid blue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 2px 2px 2px black;
+    
+}
+.operatorsKeys, #equals{
+    width: 80px;
+    height: 80px;
+    background-color:  rgb(224, 224, 224);
+    gap: 20px;
+    border: 1px solid black;
+    margin: 5px;
+    justify-items: center;
+    align-items: center;
+    font-size: 50px;
+    border: 2px solid blue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 2px 2px 2px black;
+}
+
+button:hover, #equals:hover, #clear:hover{
+    cursor: pointer;
+    background-color:  rgb(165, 165, 165);
+}
+
+button::after{
+    box-shadow: inset 2px 2px 2px black;
+}
+
